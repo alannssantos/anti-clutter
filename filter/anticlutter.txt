@@ -1,4 +1,4 @@
-! Title: Anti-Clutter by Alex Silva
+! Title: Anti-Clutter
 ! Expires: 2 days
 ! Description: Lista de filtros contra anti-adblock, paywall, pop-ups e outros anúncios de sites de nacionais e internacionais.
 ! Homepage: https://github.com/ialexsilva/anti-clutter
